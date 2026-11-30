@@ -538,17 +538,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hawtio/camel-model-v4_18@npm:@hawtio/camel-model@~4.18.5":
-  version: 4.18.5
-  resolution: "@hawtio/camel-model@npm:4.18.5"
-  checksum: 10/57820fc80c2dfee0a039d883b06f4d07032b5d6f7abb56b58e49bf2254b3a8d2ed023b7321414a33f97c64e8d2b8e25fced92ccc9bb3a410947d14af2d99147f
+"@hawtio/camel-model-v4_18@npm:@hawtio/camel-model@~4.18.6":
+  version: 4.18.6
+  resolution: "@hawtio/camel-model@npm:4.18.6"
+  checksum: 10/f639e21090e4d6881f634ea07bf6b4dbdfbc98a5f1eaaa615e07eb283c4dacaf2cab385c116716b916a3745cea9a396f9a668352bb909573039c9488566902f5
   languageName: node
   linkType: hard
 
-"@hawtio/camel-model-v4_22@npm:@hawtio/camel-model@~4.22.1":
-  version: 4.22.1
-  resolution: "@hawtio/camel-model@npm:4.22.1"
-  checksum: 10/1102662759da90665cc4e1e30caa6c13c94e09f1f07c8ef60f59a6773c762c01753e94ae3837651d63129ffcf5197d89e2425b621b4b807039be0ad21977b908
+"@hawtio/camel-model-v4_22@npm:@hawtio/camel-model@~4.22.3":
+  version: 4.22.3
+  resolution: "@hawtio/camel-model@npm:4.22.3"
+  checksum: 10/14770de1594ba44b7b49a998d281db25168563d00ada63511c558cacdc8007a9b82659c764001b79f013adb905bbf19839b2446d97ae6cf96dbdf8eaa38863d5
   languageName: node
   linkType: hard
 
@@ -557,7 +557,7 @@ __metadata:
   resolution: "@hawtio/console-minimal-assembly@workspace:."
   dependencies:
     "@hawtio/backend-middleware": "npm:^1.1.0"
-    "@hawtio/react": "npm:^2.4.2"
+    "@hawtio/react": "npm:^2.4.3"
     "@patternfly/patternfly": "npm:^6.6.1"
     "@patternfly/react-charts": "npm:^8.6.1"
     "@patternfly/react-code-editor": "npm:^6.6.2"
@@ -590,30 +590,30 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@hawtio/react@npm:^2.4.2":
-  version: 2.4.2
-  resolution: "@hawtio/react@npm:2.4.2"
+"@hawtio/react@npm:^2.4.3":
+  version: 2.4.3
+  resolution: "@hawtio/react@npm:2.4.3"
   dependencies:
-    "@hawtio/camel-model-v4_18": "npm:@hawtio/camel-model@~4.18.5"
-    "@hawtio/camel-model-v4_22": "npm:@hawtio/camel-model@~4.22.1"
+    "@hawtio/camel-model-v4_18": "npm:@hawtio/camel-model@~4.18.6"
+    "@hawtio/camel-model-v4_22": "npm:@hawtio/camel-model@~4.22.3"
     "@jolokia.js/simple": "npm:^2.6.1"
     "@module-federation/utilities": "npm:^3.1.83"
     "@monaco-editor/react": "npm:^4.7.0"
-    "@thumbmarkjs/thumbmarkjs": "npm:^1.12.0"
+    "@thumbmarkjs/thumbmarkjs": "npm:^1.13.0"
     dagre: "npm:^0.8.5"
-    dompurify: "npm:^3.4.18"
+    dompurify: "npm:^3.5.0"
     eventemitter3: "npm:^5.0.4"
     jolokia.js: "npm:^2.6.1"
     js-logger: "npm:^1.6.1"
     jwt-decode: "npm:^4.0.0"
     keycloak-js: "npm:^26.2.5"
-    oauth4webapi: "npm:^3.8.8"
+    oauth4webapi: "npm:^3.8.9"
     react-markdown: "npm:^10.1.0"
     react-split: "npm:^2.0.14"
     reactflow: "npm:^11.11.4"
     superstruct: "npm:^2.0.2"
     victory: "npm:^38.0.1"
-    xml-formatter: "npm:^3.7.0"
+    xml-formatter: "npm:^3.7.1"
   peerDependencies:
     "@patternfly/react-charts": ^8
     "@patternfly/react-code-editor": ^6
@@ -626,7 +626,7 @@ __metadata:
     react: ^17 || ^18 || ^19
     react-dom: ^17 || ^18 || ^19
     react-router: ^7
-  checksum: 10/a0b38f91ddbbeb638e18e2d45dea4f367e4f96b59649039adf793faebac77b35e9456d52edec639ea7aee8cddf227157fb95b80e1a8f8b523bde69755d5f801f
+  checksum: 10/d8fae3013e51d8ed06ab665c95607c32ce66e965dbd578b1e221a4bd471b0a3108894690d84fcd30a297bdaa301f9ee91744ccb0ccc63e52a56aa76dc267a8a5
   languageName: node
   linkType: hard
 
@@ -2098,10 +2098,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thumbmarkjs/thumbmarkjs@npm:^1.12.0":
-  version: 1.12.0
-  resolution: "@thumbmarkjs/thumbmarkjs@npm:1.12.0"
-  checksum: 10/f54a3724be09a9321344c4379462c3bea98f25b95c41bd119847b622b96b8d8538180e44e5a7f6ea3bbbc5e45b10f5fea5a1c53d5da5a953b05e9de608ed756a
+"@thumbmarkjs/thumbmarkjs@npm:^1.13.0":
+  version: 1.13.0
+  resolution: "@thumbmarkjs/thumbmarkjs@npm:1.13.0"
+  checksum: 10/753dfc07017e28d860287e44d46a029280b645fa0d552c184af5d5f89ca4938cc210579e7649c10bc56c1ebbffe160952f98bc4fa79ea234e7e46a04d094339b
   languageName: node
   linkType: hard
 
@@ -4341,15 +4341,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.4.18":
-  version: 3.4.18
-  resolution: "dompurify@npm:3.4.18"
+"dompurify@npm:^3.5.0":
+  version: 3.5.0
+  resolution: "dompurify@npm:3.5.0"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10/31e14c5c1dd1156196b71ed648f5f95f78c576f6673120f025c4d4007a05d31ac951e2e9c78a2de578a28eb00e6bbec7cfa7b3617cb6eb231df0d628df94af82
+  checksum: 10/958811c76d518c10683b78c06701552f3dd5fbc3b2de0070de5ebaa14bfd7587e1e6953e8c60852b87e02ae8e84174666f165849f6940b48efc913379e856423
   languageName: node
   linkType: hard
 
@@ -6869,10 +6869,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oauth4webapi@npm:^3.8.8":
-  version: 3.8.8
-  resolution: "oauth4webapi@npm:3.8.8"
-  checksum: 10/7a212e4ed119dff57b44b81b0b36bd2d1f3bf3b152e201a6a864c854abad7cb5d20ada33f12e64ca544f1ea18ff0dc4b20ee847a680d5c33cb519e30f19b9045
+"oauth4webapi@npm:^3.8.9":
+  version: 3.8.9
+  resolution: "oauth4webapi@npm:3.8.9"
+  checksum: 10/34d01c89a9c98e2a74d727eac65a33ac61f0dc33b16fce6ae3149bbd0690e3b59a374291f20caad46e1c3fb4b8ffd17f6e2a16e1ce2a2f7c259e5bcb60daaaac
   languageName: node
   linkType: hard
 
@@ -9342,12 +9342,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xml-formatter@npm:^3.7.0":
-  version: 3.7.0
-  resolution: "xml-formatter@npm:3.7.0"
+"xml-formatter@npm:^3.7.1":
+  version: 3.7.1
+  resolution: "xml-formatter@npm:3.7.1"
   dependencies:
     xml-parser-xo: "npm:^4.1.5"
-  checksum: 10/8ddbd08e483d2a93a59c4a6f8b4845230bdea184f0e2d356d1dd11833738d2107cf43fae213f7ab8bb650da388916224887a1e846778bf3afbee9d3bbf05383a
+  checksum: 10/3c1680d4ba561dd0fa76c7f0ef89fce912786eddff0c2b64bc616ffde8590a209cc90540f8b4c307cf5f07fb428219acfd0e6f0214e97c318a3aa73e61f7c832
   languageName: node
   linkType: hard
 
