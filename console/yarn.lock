@@ -566,7 +566,7 @@ __metadata:
     "@patternfly/react-styles": "npm:^6.6.1"
     "@patternfly/react-table": "npm:^6.6.2"
     "@patternfly/react-tokens": "npm:^6.6.1"
-    "@swc/core": "npm:^1.16.13"
+    "@swc/core": "npm:^1.16.22"
     "@types/react": "npm:^18.3.23"
     "@types/react-dom": "npm:^18.3.7"
     body-parser: "npm:^2.4.0"
@@ -2030,7 +2030,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/core@npm:^1.16.13":
+"@swc/core@npm:^1.16.22":
   version: 1.16.22
   resolution: "@swc/core@npm:1.16.22"
   dependencies:
