@@ -69,7 +69,7 @@
     <picocli-version>4.7.7</picocli-version>
     <servlet-api-version>5.0.0</servlet-api-version>
     <servlet-api61-version>6.1.0</servlet-api61-version>
-    <slf4j-version>2.0.11</slf4j-version>
+    <slf4j-version>2.0.20</slf4j-version>
 
     <!-- Used for maven-frontend-plugin -->
     <node-version>v26.14.0</node-version>
