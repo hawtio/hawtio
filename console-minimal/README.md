@@ -11,7 +11,7 @@ This assembles all Hawtio.next components for the Web console for Java.
 
 ### Install development tools
 
-* [Node.js](http://nodejs.org) >= 16
+* [Node.js](http://nodejs.org) >= 22 (v26 LTS is used by the Maven build)
 * [Yarn v3](https://yarnpkg.com)
 
 ### Install project dependencies
