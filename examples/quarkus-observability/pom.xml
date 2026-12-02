@@ -163,6 +163,12 @@
       <version>${commons-codec-version}</version>
     </dependency>
 
+    <dependency>
+      <groupId>org.slf4j</groupId>
+      <artifactId>slf4j-api</artifactId>
+      <version>${slf4j-version}</version>
+    </dependency>
+
     <!-- Minimal test dependencies to *-deployment artifacts for consistent Hawtio project build order -->
     <dependency>
       <groupId>io.hawt</groupId>
