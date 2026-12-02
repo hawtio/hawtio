@@ -7,7 +7,7 @@ Guidelines for AI coding agents working on this repository.
 - Primary language: Java (backend), TypeScript + React (frontend)
 - Build tool: Maven (backend), Yarn v4 + Webpack (frontend)
 - Java version: 17 / 21 / 25 (all supported; CI tests against each)
-- Node.js version: v22 (managed by `frontend-maven-plugin`)
+- Node.js version: v26 (managed by `frontend-maven-plugin`)
 - UI framework: [PatternFly v6](https://www.patternfly.org/)
 - Commit style: [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) (`feat:`, `fix:`, `chore:`, etc.)
 
