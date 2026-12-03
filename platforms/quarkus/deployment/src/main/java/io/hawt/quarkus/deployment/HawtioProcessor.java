@@ -21,7 +21,9 @@ import io.hawt.web.auth.AuthenticationFilter;
 import io.hawt.web.auth.ClientRouteRedirectFilter;
 import io.hawt.web.auth.LoginServlet;
 import io.hawt.web.auth.LogoutServlet;
+import io.hawt.web.auth.SessionExpiryFilter;
 import io.hawt.web.filters.BaseTagHrefFilter;
+import io.hawt.web.filters.ResponseHeadersFilter;
 import io.quarkus.arc.deployment.AdditionalBeanBuildItem;
 import io.quarkus.deployment.Capabilities;
 import io.quarkus.deployment.Capability;
@@ -170,7 +172,9 @@ public class HawtioProcessor {
 
                 FilterBuildItem.Builder builder = FilterBuildItem.builder(filterMetaData.getFilterName(), getClassName(filterClass));
                 if (filterClass.equals(BaseTagHrefFilter.class.getName())
-                    || filterClass.equals(ClientRouteRedirectFilter.class.getName())) {
+                    || filterClass.equals(ClientRouteRedirectFilter.class.getName())
+                    || filterClass.equals(SessionExpiryFilter.class.getName())
+                    || filterClass.equals(ResponseHeadersFilter.class.getName())) {
                     builder.addInitParam(PARAM_APPLICATION_CONTEXT_PATH, DEFAULT_CONTEXT_PATH);
                 }
 
