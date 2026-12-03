@@ -14,17 +14,27 @@ public class CacheHeadersFilter extends HttpHeaderFilter {
     static String INCLUDE_SERVLET_PATH = "jakarta.servlet.include.servlet_path";
     static String INCLUDE_PATH_INFO = "jakarta.servlet.include.path_info";
 
-    static final String HASHED_RESOURCES_PATH = "/static/";
+    String HASHED_RESOURCES_PATH = "/static/";
     static final String NO_CACHE = "max-age=0, no-cache, must-revalidate, proxy-revalidate, private";
     static final String CACHE_IMMUTABLE = "public, max-age=31536000, immutable";
     static final String CACHE_REVALIDATE = "no-cache";
 
     private ServletContext servletContext;
+    // context path that may be set by Quarkus
+    private String appContextPath;
 
     @Override
     public void init(FilterConfig filterConfig) throws ServletException {
         super.init(filterConfig);
         servletContext = filterConfig.getServletContext();
+
+        // Under Quarkus we run as "/" context path, so we need different check for static resources
+        // Under Spring Boot, we use resources with ResourceHandlerRegistration.setCacheControl()
+        appContextPath = filterConfig.getInitParameter(BaseTagHrefFilter.PARAM_APPLICATION_CONTEXT_PATH);
+        if (appContextPath == null || "/".equals(appContextPath)) {
+            appContextPath = "";
+        }
+        HASHED_RESOURCES_PATH = appContextPath + HASHED_RESOURCES_PATH;
     }
 
     @Override
