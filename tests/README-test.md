@@ -121,7 +121,7 @@ These tests confirm that the JMX tree UI reliably supports expand/collapse actio
 > Plugin Page Test is Hawtio Standalone specific.
 
 ## About Modal
-- **Standalone:** Check "Hawtio Management Console" header and component (e.g., "Hawtio React") appear and modal closes.
+- **Standalone:** Check "Red Hat build of HawtIO" header and component (e.g., "Hawtio React") appear and modal closes.
 - **Online:** Check "Red Hat build of HawtIO" header, components ("Hawtio React", "Hawtio Online") appear and modal closes.
 
 ## Help Page
