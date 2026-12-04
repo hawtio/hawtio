@@ -458,6 +458,12 @@ public class ProxyServlet extends HttpServlet {
         for (Header header : proxyResponse.getAllHeaders()) {
             if (hopByHopHeaders.containsHeader(header.getName()))
                 continue;
+            if (header.getName().equalsIgnoreCase(HttpHeaders.CACHE_CONTROL)
+                && servletResponse.containsHeader(HttpHeaders.CACHE_CONTROL)) {
+                // Prevent storage of all management responses from remote Jolokia Agent
+                servletResponse.setHeader(HttpHeaders.CACHE_CONTROL, "no-store, no-cache, must-revalidate, private");
+                continue;
+            }
             if (header.getName().equalsIgnoreCase(HttpHeaders.WWW_AUTHENTICATE)) {
                 // for browser purposes we want to avoid using browser native popup for entering credentials
                 // and storing them in browser's password manager. The best way to do it is to ensure that

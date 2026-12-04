@@ -14,23 +14,52 @@ public class CacheHeadersFilter extends HttpHeaderFilter {
     static String INCLUDE_SERVLET_PATH = "jakarta.servlet.include.servlet_path";
     static String INCLUDE_PATH_INFO = "jakarta.servlet.include.path_info";
 
+    private String hashedResourcesPath = "/static/";
+    static final String NO_CACHE = "max-age=0, no-cache, must-revalidate, proxy-revalidate, private";
+    static final String CACHE_IMMUTABLE = "public, max-age=31536000, immutable";
+    static final String CACHE_REVALIDATE = "no-cache";
+
     private ServletContext servletContext;
 
     @Override
     public void init(FilterConfig filterConfig) throws ServletException {
         super.init(filterConfig);
         servletContext = filterConfig.getServletContext();
+
+        // Under Quarkus we run as "/" context path, so we need different check for static resources
+        // Under Spring Boot, we use resources with ResourceHandlerRegistration.setCacheControl()
+        String appContextPath = filterConfig.getInitParameter(BaseTagHrefFilter.PARAM_APPLICATION_CONTEXT_PATH);
+        if (appContextPath == null || "/".equals(appContextPath)) {
+            appContextPath = "";
+        }
+        hashedResourcesPath = appContextPath + hashedResourcesPath;
     }
 
     @Override
     protected void addHeaders(HttpServletRequest request, HttpServletResponse response)
         throws IOException {
-        if (!cacheInBrowser(request)) {
-            response.setHeader("Cache-Control", "max-age=0, no-cache, must-revalidate, proxy-revalidate, private");
+        String resourcePath = cacheableResourcePath(request);
+        if (resourcePath == null) {
+            response.setHeader("Cache-Control", NO_CACHE);
+        } else if (resourcePath.startsWith(hashedResourcesPath)) {
+            response.setHeader("Cache-Control", CACHE_IMMUTABLE);
+        } else {
+            response.setHeader("Cache-Control", CACHE_REVALIDATE);
         }
     }
 
-    public boolean cacheInBrowser(HttpServletRequest request) throws MalformedURLException {
+    /**
+     * Returns the path of the static resource that may be cached by the browser, or {@code null} if the
+     * response should not be cached at all.
+     */
+    private String cacheableResourcePath(HttpServletRequest request) throws MalformedURLException {
+
+        // only GET/HEAD responses can be cached by browsers. This also skips the resource lookup
+        // for Jolokia POST requests, which the UI sends every few seconds
+        String method = request.getMethod();
+        if (!"GET".equals(method) && !"HEAD".equals(method)) {
+            return null;
+        }
 
         String servletPath = null;
         String pathInfo = null;
@@ -44,15 +73,20 @@ public class CacheHeadersFilter extends HttpHeaderFilter {
             pathInfo = request.getPathInfo();
         }
 
+        // Jolokia and proxy responses are dynamic and never served from static resources
+        if ("/jolokia".equals(servletPath) || "/proxy".equals(servletPath)) {
+            return null;
+        }
+
         String resourcePath = joinPaths(servletPath, pathInfo);
 
         // Don't cache the index.html file.
         if (resourcePath.equals("/") || resourcePath.endsWith("/index.html")) {
-            return false;
+            return null;
         }
 
         // Cache the other static resources.
-        return servletContext.getResource(resourcePath) != null;
+        return servletContext.getResource(resourcePath) != null ? resourcePath : null;
     }
 
     private String joinPaths(String p1, String p2) {

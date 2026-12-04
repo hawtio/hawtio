@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.io.OutputStream;
 import java.util.List;
 
+import io.hawt.web.filters.BaseTagHrefFilter;
 import jakarta.servlet.Filter;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.FilterConfig;
@@ -49,6 +50,21 @@ public class SessionExpiryFilter implements Filter {
         authConfiguration = AuthenticationConfiguration.getConfiguration(filterConfig.getServletContext());
 
         this.pathIndex = ServletHelpers.hawtioPathIndex(filterConfig.getServletContext());
+        // Under Quarkus we need this filter init parameter for proper uri components handling (we need
+        // to skip /hawtio part of the URI, which is _not_ a context path)
+        String appContextPath = filterConfig.getInitParameter(BaseTagHrefFilter.PARAM_APPLICATION_CONTEXT_PATH);
+        if (appContextPath != null && !appContextPath.trim().isEmpty() && !"/".equals(appContextPath.trim())) {
+            this.pathIndex = 0;
+            int index = 0;
+            while (true) {
+                index = appContextPath.indexOf('/', index);
+                if (index == -1) {
+                    break;
+                }
+                index++;
+                this.pathIndex++;
+            }
+        }
     }
 
     @Override
