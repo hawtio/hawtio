@@ -36,10 +36,18 @@ public class HawtioWebMvcConfigurer implements WebMvcConfigurer {
         // we don't have to add separate resources for each subdirectory - top level handler is enough
         // "classpath:" prefixed resources will be added as ClassPathContextResource
         // non URI resources (like "/") will be added as ServletContextResource (because we're in web app!)
+
+        // Hashed assets only
+        registry
+            .addResourceHandler(endpointPath.resolveUrlMapping("hawtio", "/static/**"))
+            .addResourceLocations("/static/", "classpath:/hawtio-static/static/")
+            .setCacheControl(CacheControl.maxAge(Duration.ofDays(365)).immutable().cachePublic());
+
+        // Everything else (index.html, hawtconfig.json, favicon, ...)
         registry
             .addResourceHandler(endpointPath.resolveUrlMapping("hawtio", "/**"))
             .addResourceLocations("/", "classpath:/hawtio-static/")
-            .setCacheControl(CacheControl.maxAge(Duration.ofDays(365)).immutable().cachePublic());
+            .setCacheControl(CacheControl.noCache());
     }
 
 }
