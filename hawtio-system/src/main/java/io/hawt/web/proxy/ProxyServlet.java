@@ -460,8 +460,8 @@ public class ProxyServlet extends HttpServlet {
                 continue;
             if (header.getName().equalsIgnoreCase(HttpHeaders.CACHE_CONTROL)
                 && servletResponse.containsHeader(HttpHeaders.CACHE_CONTROL)) {
-                // Hawtio's CacheHeadersFilter has already set its own (stricter) policy - don't add
-                // a second Cache-Control header with the value from the remote Jolokia agent
+                // Prevent storage of all management responses from remote Jolokia Agent
+                servletResponse.setHeader(HttpHeaders.CACHE_CONTROL, "no-store, no-cache, must-revalidate, private");
                 continue;
             }
             if (header.getName().equalsIgnoreCase(HttpHeaders.WWW_AUTHENTICATE)) {
