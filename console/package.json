@@ -22,11 +22,11 @@
     "monaco-editor": "~0.56.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router": "^7.18.5"
+    "react-router": "^7.18.7"
   },
   "devDependencies": {
     "@hawtio/backend-middleware": "^1.1.0",
-    "@swc/core": "^1.16.13",
+    "@swc/core": "^1.16.22",
     "@types/react": "^18.3.23",
     "@types/react-dom": "^18.3.7",
     "body-parser": "^2.4.0",
@@ -40,8 +40,8 @@
     "swc-loader": "^0.2.7",
     "ts-loader": "^9.6.2",
     "typescript": "5",
-    "webpack": "^5.112.2",
-    "webpack-cli": "^7.2.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1",
     "webpack-dev-server": "^6.1.0"
   },
   "resolutions": {
