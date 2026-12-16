@@ -60,6 +60,7 @@ def convert(text, parent_version):
     text = CODEC.sub('', text)
     text = QDEPLOY.sub('', text)
     text = HAWT_VER.sub(r'\1<version>${hawtio-version}</version>', text)
+    text = re.sub(r'\n{3,}', '\n\n', text)
     return text
 
 
