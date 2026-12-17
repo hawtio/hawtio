@@ -557,7 +557,7 @@ __metadata:
   resolution: "@hawtio/console-minimal-assembly@workspace:."
   dependencies:
     "@hawtio/backend-middleware": "npm:^1.1.0"
-    "@hawtio/react": "npm:^2.4.3"
+    "@hawtio/react": "npm:^2.5.0"
     "@patternfly/patternfly": "npm:^6.6.1"
     "@patternfly/react-charts": "npm:^8.6.1"
     "@patternfly/react-code-editor": "npm:^6.6.2"
@@ -588,20 +588,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@hawtio/react@npm:^2.4.3":
-  version: 2.4.3
-  resolution: "@hawtio/react@npm:2.4.3"
+"@hawtio/react@npm:^2.5.0":
+  version: 2.5.0
+  resolution: "@hawtio/react@npm:2.5.0"
   dependencies:
     "@hawtio/camel-model-v4_18": "npm:@hawtio/camel-model@~4.18.6"
     "@hawtio/camel-model-v4_22": "npm:@hawtio/camel-model@~4.22.3"
-    "@jolokia.js/simple": "npm:^2.6.1"
+    "@jolokia.js/simple": "npm:^2.7.0"
     "@module-federation/utilities": "npm:^3.1.83"
     "@monaco-editor/react": "npm:^4.7.0"
     "@thumbmarkjs/thumbmarkjs": "npm:^1.13.0"
     dagre: "npm:^0.8.5"
-    dompurify: "npm:^3.5.0"
+    dompurify: "npm:^3.5.1"
     eventemitter3: "npm:^5.0.4"
-    jolokia.js: "npm:^2.6.1"
+    jolokia.js: "npm:^2.7.0"
     js-logger: "npm:^1.6.1"
     jwt-decode: "npm:^4.0.0"
     keycloak-js: "npm:^26.2.5"
@@ -624,7 +624,7 @@ __metadata:
     react: ^17 || ^18 || ^19
     react-dom: ^17 || ^18 || ^19
     react-router: ^7
-  checksum: 10/d8fae3013e51d8ed06ab665c95607c32ce66e965dbd578b1e221a4bd471b0a3108894690d84fcd30a297bdaa301f9ee91744ccb0ccc63e52a56aa76dc267a8a5
+  checksum: 10/8798aded4eb3e1647cd9e5f880a2371838feaf3070d72eb6de78a668dd14c3ec671d96fb71cc74243edc516b9b5af05021a92f992443ca6f2cb10a5914870e4a
   languageName: node
   linkType: hard
 
@@ -951,12 +951,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jolokia.js/simple@npm:^2.6.1":
-  version: 2.6.1
-  resolution: "@jolokia.js/simple@npm:2.6.1"
+"@jolokia.js/simple@npm:^2.7.0":
+  version: 2.7.0
+  resolution: "@jolokia.js/simple@npm:2.7.0"
   dependencies:
-    jolokia.js: "npm:2.6.1"
-  checksum: 10/195260df2fa87b498b55bbe9a4a926f488999c49820c68d1e9cc9cc86eb1d8725971c74265d9a4223c9b04c2c3fe296efdd4a6f8871c170356226c2bc459fe1c
+    jolokia.js: "npm:2.7.0"
+  checksum: 10/b0847fe549d87ac5bd3c9109db3976f7cee7a1493c476902ac4e4cbcae3efa492063c7952d4450a05f93b2088ee7647a730cbedf623b0b1b20566d92979f8213
   languageName: node
   linkType: hard
 
@@ -4330,15 +4330,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.5.0":
-  version: 3.5.0
-  resolution: "dompurify@npm:3.5.0"
+"dompurify@npm:^3.5.1":
+  version: 3.5.1
+  resolution: "dompurify@npm:3.5.1"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10/958811c76d518c10683b78c06701552f3dd5fbc3b2de0070de5ebaa14bfd7587e1e6953e8c60852b87e02ae8e84174666f165849f6940b48efc913379e856423
+  checksum: 10/c992394444b553fcfbb85adeca336503d62e822d64c8b5231206367b21cd8c0679fef03fa7dea3e611fb0552ccaf4d7eb3744464107f5394ce42deaa862d4f4f
   languageName: node
   linkType: hard
 
@@ -5904,10 +5904,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jolokia.js@npm:2.6.1, jolokia.js@npm:^2.6.1":
-  version: 2.6.1
-  resolution: "jolokia.js@npm:2.6.1"
-  checksum: 10/951b5a9105ecc50a103583261b795971ae32653e6ebbaba0ca3e22231ffc71ffa1900c62e9a7fc2cc6ecad61ae621a26a479bf81ae3e81a28c0073435460a490
+"jolokia.js@npm:2.7.0, jolokia.js@npm:^2.7.0":
+  version: 2.7.0
+  resolution: "jolokia.js@npm:2.7.0"
+  checksum: 10/d026e88fd286c2536111b226ed3d7612be5cd80a81b12f1dc570a9e0ca79ad0c80122a393a00168c643a7e2a7dc3b0bf82590193b6d825cd3881236545e3c0a4
   languageName: node
   linkType: hard
 
