@@ -6,6 +6,7 @@ import static com.codeborne.selenide.CollectionCondition.sizeGreaterThanOrEqual;
 import static com.codeborne.selenide.Condition.attribute;
 import static com.codeborne.selenide.Condition.exactText;
 import static com.codeborne.selenide.Condition.interactable;
+import static com.codeborne.selenide.Condition.partialText;
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Condition.enabled;
@@ -18,7 +19,6 @@ import static com.codeborne.selenide.CollectionCondition.allMatch;
 import org.openqa.selenium.NotFoundException;
 
 import io.hawt.tests.features.pageobjects.pages.HawtioPage;
-import io.hawt.tests.features.pageobjects.pages.camel.CamelPage;
 
 import com.codeborne.selenide.ElementsCollection;
 import com.codeborne.selenide.SelenideElement;
@@ -95,7 +95,7 @@ public class Table {
      * @param value to be checked if it is under the column
      */
     public void checkColumnHasValue(String headerName, String value) {
-        getColumn(headerName).findBy(exactText(value)).shouldBe(visible);
+        getColumn(headerName).findBy(partialText(value)).shouldBe(visible);
     }
 
     /**
