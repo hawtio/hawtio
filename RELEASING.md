@@ -75,6 +75,18 @@ mvn -o -q -Pexamples,e2e validate
 git commit -am "fix(e2e): update tests and examples to 5.5-SNAPSHOT"
 ```
 
+#### Update the released version in the docs and JBang
+
+Once the release is available on Maven Central, update the references to the latest released version (e.g. `5.3.0` to `5.4.0`) in the following files and commit the change:
+
+- `README.md`: the Maven dependency examples and the links to the examples (`tree/hawtio-5.4.0/examples/...`)
+- `hawtio-jbang/src/main/jbang/main/HawtioJBang.java` and `hawtio-jbang/dist/HawtioJBang.java`: the default `hawtio.jbang.version` in `//DEPS`
+
+```console
+grep -n "5\.3\.0" README.md
+grep -n "hawtio.jbang.version" hawtio-jbang/src/main/jbang/main/HawtioJBang.java hawtio-jbang/dist/HawtioJBang.java
+```
+
 #### GitHub release
 
 Go to [GitHub releases page](https://github.com/hawtio/hawtio/releases) and draft a new release based on the tag you have just released (e.g. `hawtio-4.5.0`) with release notes. Upload and attach the following artifacts to the release notes:
