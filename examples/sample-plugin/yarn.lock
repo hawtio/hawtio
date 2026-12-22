@@ -542,9 +542,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hawtio/react@npm:^2.5.0":
-  version: 2.5.0
-  resolution: "@hawtio/react@npm:2.5.0"
+"@hawtio/react@npm:^2.5.1":
+  version: 2.5.1
+  resolution: "@hawtio/react@npm:2.5.1"
   dependencies:
     "@hawtio/camel-model-v4_18": "npm:@hawtio/camel-model@~4.18.6"
     "@hawtio/camel-model-v4_22": "npm:@hawtio/camel-model@~4.22.3"
@@ -578,7 +578,7 @@ __metadata:
     react: ^17 || ^18 || ^19
     react-dom: ^17 || ^18 || ^19
     react-router: ^7
-  checksum: 10/8798aded4eb3e1647cd9e5f880a2371838feaf3070d72eb6de78a668dd14c3ec671d96fb71cc74243edc516b9b5af05021a92f992443ca6f2cb10a5914870e4a
+  checksum: 10/66f045741fc3fa7b3efa2a1eaf0d18e012a8edcf05d196291948669a7c059e9a03832a246a058d39fde325b5726215800752c2d1c63f8f0953ad80ba0cc26b83
   languageName: node
   linkType: hard
 
@@ -4884,7 +4884,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "hawtio-sample-plugin@workspace:."
   dependencies:
-    "@hawtio/react": "npm:^2.5.0"
+    "@hawtio/react": "npm:^2.5.1"
     "@patternfly/patternfly": "npm:^6.6.1"
     "@patternfly/react-charts": "npm:^8.6.1"
     "@patternfly/react-code-editor": "npm:^6.6.2"
