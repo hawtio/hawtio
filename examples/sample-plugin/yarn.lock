@@ -4903,7 +4903,7 @@ __metadata:
     monaco-editor: "npm:~0.56.0"
     react: "npm:^18.3.1"
     react-dom: "npm:^18.3.1"
-    react-router: "npm:^7.18.7"
+    react-router: "npm:^7.18.8"
     style-loader: "npm:^4.0.0"
     swc-loader: "npm:^0.2.7"
     webpack: "npm:^5.113.0"
@@ -7273,9 +7273,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:^7.18.7":
-  version: 7.18.7
-  resolution: "react-router@npm:7.18.7"
+"react-router@npm:^7.18.8":
+  version: 7.18.8
+  resolution: "react-router@npm:7.18.8"
   dependencies:
     cookie: "npm:^1.0.1"
     set-cookie-parser: "npm:^2.6.0"
@@ -7288,7 +7288,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10/fef162859233597659709d5c42ae09925f16360706c5f44609d05bc141da8d9b5d49882bd395e2a0d10a67be7c15f398a0f82a5257e7f8afacf944a457df24ed
+  checksum: 10/0a45f5f2692dbd22401cfd3bcecffdcfb0badbbe8202db3dfd915008a2733bb784f5302e627d969d92b45f2a23016745bd226c619d2e559306d212e42c4e9587
   languageName: node
   linkType: hard
 
